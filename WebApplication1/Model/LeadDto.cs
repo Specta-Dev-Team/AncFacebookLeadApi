@@ -1,4 +1,4 @@
-﻿using System;
+﻿using WebApplication1.Dto;
 namespace WebApplication1.Model
 {
     public class LeadDto
@@ -9,8 +9,8 @@ namespace WebApplication1.Model
         public Boolean isOrganic { get; set; }
         public string dateCreated { get; set; }
 
-     
 
-        public Datadto data { get; set; }
+
+        public StudentsDto data { get; set; }
     }
 }

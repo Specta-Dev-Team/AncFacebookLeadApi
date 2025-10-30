@@ -1,6 +1,6 @@
-﻿namespace WebApplication1.Mapper
-{
-    public class MetaLeadMapper
-    {
-    }
-}
+﻿//namespace WebApplication1.Mapper
+//{
+//    public class MetaLeadMapper
+//    {
+//    }
+//}

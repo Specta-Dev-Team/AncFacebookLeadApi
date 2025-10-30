@@ -1,6 +1,4 @@
-﻿using Microsoft.AspNetCore.SignalR;
-using System.ComponentModel.DataAnnotations;
-using System.Globalization;
+﻿using System.ComponentModel.DataAnnotations;
 
 namespace WebApplication1.Model
 
@@ -24,5 +22,5 @@ namespace WebApplication1.Model
 
     }
 
-    
+
 }

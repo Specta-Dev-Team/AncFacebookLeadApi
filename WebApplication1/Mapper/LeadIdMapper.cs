@@ -12,9 +12,9 @@ namespace WebApplication1.Mapper
             {
                 LEADGENID = dto.leadgen_id
 
-               
 
-            };     
+
+            };
         }
 
     }
